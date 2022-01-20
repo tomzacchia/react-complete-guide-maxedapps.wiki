@@ -13,9 +13,6 @@
    * [Updating state that depends on previous state](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/daebaeb0314c342c6cff434bacb6a8d6f076d8d2/src/components/NewExpense/ExpenseForm.js#L14)
    * [Controlled Components: using value attribute](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/6d7fef537ab049bfd2ae3626f37495a13593c940/src/components/NewExpense/ExpenseForm.js#L35)
 
-   * []()
-   * []()
-   * []()
-   * []()
-   * []()
+## Conditional Rendering
+   * [Use of AND Operator - &&](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/fbb5b4ae25432d8a1cc767fa03c9d36445952215/src/components/Expenses/ExpenseItemsContainer.js#L28)
    * []()
