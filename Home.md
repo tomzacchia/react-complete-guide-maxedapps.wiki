@@ -15,4 +15,18 @@
 
 ## Conditional Rendering
    * [Use of AND Operator - &&](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/fbb5b4ae25432d8a1cc767fa03c9d36445952215/src/components/Expenses/ExpenseItemsContainer.js#L28)
+
+## Styling React Components
+   * [How to use CSS Modules](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/dc5d333477bb739e5a9add117821b8ee5c378b5b/src/components/UI/Button/Button.js#L4)
+   * [Using name import](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/bf632d153dd01d6f6d3666211058459a7cc60ba0/src/components/CourseGoals/CourseInput/CourseInput.js#L29)
+   * [Using media queries with CSS Modules](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/bf632d153dd01d6f6d3666211058459a7cc60ba0/src/components/UI/Button/Button.module.css#L23)
+
+
+   * []()
+   * []()
+   * []()
+   * []()
+   * []()
+   * []()
+   * []()
    * []()
