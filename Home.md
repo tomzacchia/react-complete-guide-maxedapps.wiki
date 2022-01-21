@@ -21,12 +21,4 @@
    * [Using name import](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/bf632d153dd01d6f6d3666211058459a7cc60ba0/src/components/CourseGoals/CourseInput/CourseInput.js#L29)
    * [Using media queries with CSS Modules](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/bf632d153dd01d6f6d3666211058459a7cc60ba0/src/components/UI/Button/Button.module.css#L23)
 
-
-   * []()
-   * []()
-   * []()
-   * []()
-   * []()
-   * []()
-   * []()
    * []()
