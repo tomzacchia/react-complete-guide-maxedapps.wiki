@@ -24,7 +24,7 @@
 ## Fragments, Portals & `Refs`
    * [Using Fragments to avoid `div` hell](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/85b8f60dfdc7bdd88dd9afbe7381f04b54e2e731/src/components/Users/AddUser.js#L48)
    * [Portals](###Portals)
-   * [Refs] 
+   * [Refs](###Refs)
 
 
 ### Portals
@@ -61,3 +61,5 @@
 ```js     
     nameInputRef.current.value = ""; 
 ```
+
+[Refs Description](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/f1422411f0c1532ad13cb175625bca0c150e2a01/src/components/Users/AddUser.js#L11)
