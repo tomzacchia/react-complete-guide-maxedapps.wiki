@@ -48,10 +48,10 @@
 ### Refs
 
 1. ```js useRef()``` hook
-```  const nameInputRef = useRef(); ```
+```js const nameInputRef = useRef()```
 
 2. Accessing `Refs'` value during event handling
-```     const enteredName = nameInputRef.current.value;```
+```js     const enteredName = nameInputRef.current.value;```
 
 3. Updating `Refs'` state. NOTE: should rarely be done except in some use cases
-```     nameInputRef.current.value = ""; ```
+```js     nameInputRef.current.value = ""; ```
