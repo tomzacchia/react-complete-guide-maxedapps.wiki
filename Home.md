@@ -23,8 +23,8 @@
 
 ## Fragments, Portals & `Refs`
    * [Using Fragments to avoid `div` hell](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/85b8f60dfdc7bdd88dd9afbe7381f04b54e2e731/src/components/Users/AddUser.js#L48)
-
    * [Portals](###Portals)
+   * [Refs] 
 
 
 ### Portals
@@ -44,3 +44,14 @@
 ```
 
 [Portals description](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/4f36d03c39135e67d444e2d653d42f200fb33df7/src/components/UI/ErrorModal.js#L32)
+
+### Refs
+
+1. ```js useRef()``` hook
+```  const nameInputRef = useRef(); ```
+
+2. Accessing `Refs'` value during event handling
+```     const enteredName = nameInputRef.current.value;```
+
+3. Updating `Refs'` state. NOTE: should rarely be done except in some use cases
+```     nameInputRef.current.value = ""; ```
