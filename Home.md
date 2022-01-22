@@ -21,4 +21,5 @@
    * [Using name import](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/bf632d153dd01d6f6d3666211058459a7cc60ba0/src/components/CourseGoals/CourseInput/CourseInput.js#L29)
    * [Using media queries with CSS Modules](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/bf632d153dd01d6f6d3666211058459a7cc60ba0/src/components/UI/Button/Button.module.css#L23)
 
-   * []()
+## Fragments, Portals & `Refs`
+   * [Using Fragments to avoid `div` hell](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/85b8f60dfdc7bdd88dd9afbe7381f04b54e2e731/src/components/Users/AddUser.js#L48)
