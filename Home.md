@@ -33,3 +33,11 @@
     <div id="backdrop-root"></div>
     <div id="overlay-root"></div>
 ```
+
+2. Use ```js ReactDOM.createPortal() ``` API to render children into an existing DOM node, i.e `<div id="backdrop-root"></div>`
+```js
+      {ReactDOM.createPortal(
+        <Backdrop onConfirm={props.onConfirm} />, // 1st Arg: Component
+        document.getElementById("backdrop-root") // 2nd Arg: existing DOM node
+      )}
+```
