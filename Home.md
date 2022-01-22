@@ -24,6 +24,7 @@
 ## Fragments, Portals & `Refs`
    * [Using Fragments to avoid `div` hell](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/85b8f60dfdc7bdd88dd9afbe7381f04b54e2e731/src/components/Users/AddUser.js#L48)
 
+   * [Portals](### Portals)
 
 
 ### Portals
@@ -41,3 +42,5 @@
         document.getElementById("backdrop-root") // 2nd Arg: existing DOM node
       )}
 ```
+
+[Portals description](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/4f36d03c39135e67d444e2d653d42f200fb33df7/src/components/UI/ErrorModal.js#L32)
