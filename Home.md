@@ -23,3 +23,13 @@
 
 ## Fragments, Portals & `Refs`
    * [Using Fragments to avoid `div` hell](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/85b8f60dfdc7bdd88dd9afbe7381f04b54e2e731/src/components/Users/AddUser.js#L48)
+
+
+
+### Portals
+
+1. Inside of `index.html` we specify containers for the components we want to portal
+```html
+    <div id="backdrop-root"></div>
+    <div id="overlay-root"></div>
+```
