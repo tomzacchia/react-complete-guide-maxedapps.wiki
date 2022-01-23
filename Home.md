@@ -27,6 +27,8 @@
    * [Refs](###Refs)
 
 
+***
+
 ### Portals
 
 1. Inside of `index.html` we specify containers for the components we want to portal
@@ -44,6 +46,9 @@
 ```
 
 [Portals description](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/4f36d03c39135e67d444e2d653d42f200fb33df7/src/components/UI/ErrorModal.js#L32)
+
+
+***
 
 ### Refs
 
@@ -63,6 +68,9 @@
 ```
 
 [Refs Description](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/f1422411f0c1532ad13cb175625bca0c150e2a01/src/components/Users/AddUser.js#L11)
+
+
+***
 
 ### useEffect
 
