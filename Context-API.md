@@ -4,7 +4,7 @@
 
 ### 1. React.createContext
 
-```js const MyContext = React.createContext(defaultValue); ```
+```js const MyContext = React.createContext(defaultValue);```
 
 Returns an instance of a Context object. When our subscribes to this Context object it will get current context value from the closest matching `Provider` above it in the tree.
 
@@ -22,7 +22,7 @@ The `Context` object comes with a `Provider` component that allows consuming com
 
 ```js <MyContext.Provider value={{something: 'something'}}>```
 
-Consumers will re-render every time the `Provider` re-renders because ```js {something: 'something'} === {something: 'something'}``` equates to ```js false```. [Medium article](https://medium.com/@jvcjunior/reference-identity-in-javascript-react-performance-12a8354addad).
+Consumers will re-render every time the `Provider` re-renders because ```{something: 'something'} === {something: 'something'}``` equates to ```js false```. [Medium article](https://medium.com/@jvcjunior/reference-identity-in-javascript-react-performance-12a8354addad).
 
 ### 3. `useContext` hook
 
