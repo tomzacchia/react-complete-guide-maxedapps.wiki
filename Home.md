@@ -70,7 +70,7 @@ Data fetching, setting up a subscription and manually changing the DOM in React 
 
 > `useEffect` behaves like `componentDidMount`, `componentDidUpdate` and `componentWillUnmount` combined
 
-** Effects without Cleanup **
+**Effects without Cleanup**
 Network request and logging are common side effects that don't require cleanup. We run them and forget about them. 
 
 ```js
