@@ -29,6 +29,9 @@
 
 ## useEffect, Reducers and Context API
 * [useEffect uncommon use case - form validation](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/9a513247eca0a349558d7555f8298036a186a6d2/src/components/Login/Login.js#L14)
+* [useReducer in code](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/a49155d496be93b0e5516b5cb9b9c37391cdfbfe/src/components/Login/Login.js)
+* [useReducer - Form Input Example](https://github.com/tomzacchia/react-complete-guide-maxedapps/wiki/useReducer-Example---Form-Input-and-Validation)
+
 
 ***
 
