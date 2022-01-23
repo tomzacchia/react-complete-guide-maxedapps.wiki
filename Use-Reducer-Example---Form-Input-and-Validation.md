@@ -40,6 +40,7 @@ function emailReducer(state, action) {
     case "USER_EMAIL_INPUT":
       return { value: action.payload, isValid: action.payload.includes("@") };
     case "INPUT_BLUR":
+      // NOTE: state.value is guaranteed to be fresh
       return { ...state, isValid: state.value.includes("@") };
     default:
       return { value: "", isValid: false };
