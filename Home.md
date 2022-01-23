@@ -27,6 +27,9 @@
    * [Refs](###Refs)
 
 
+## useEffect, Reducers and Context API
+* [useEffect uncommon use case - form validation](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/9a513247eca0a349558d7555f8298036a186a6d2/src/components/Login/Login.js#L14)
+
 ***
 
 ### Portals
