@@ -90,5 +90,27 @@ Network request and logging are common side effects that don't require cleanup. 
 
 `What does useEffect do?` We tell React that our component needs to do something after render. The function we pass in, anonymous in this case, will be referred to as our `effect`. By placing `useEffect` inside of our component we have access to the component's local memory via Javascript's closures.
  
+**Effect with Cleanup**
 
+If our effect returns a function, React will run it during clean up. This allows us to add and remove subscriptions in the same effect. 
 
+**When does React clean up an effect?** React cleans up effects from the previous render before running the effects for the current render. This behaviour helps avoid bugs of referencing stale data. This behaviour is similar to `componentDidUpdate`. [reactjs documentation](https://reactjs.org/docs/hooks-effect.html#explanation-why-effects-run-on-each-update)
+
+```js
+  useEffect(() => {
+    function handleStatusChange(status) {
+      setIsOnline(status.isOnline);
+    }
+    ChatAPI.subscribeToFriendStatus(props.friend.id, handleStatusChange);
+    // Specify how to clean up after this effect:
+    return function cleanup() {
+      ChatAPI.unsubscribeFromFriendStatus(props.friend.id, handleStatusChange);
+    };
+  });
+```
+
+**Tips**
+
+1. Use multiple effects to separate concerns
+
+2. React can *skip* executing an effect if certain values haven't changed between re-renders. Include all props and state that are used by the effect into the dependency array as to avoid referencing stale values. Empty arrays `[]` executes and cleans up once.
