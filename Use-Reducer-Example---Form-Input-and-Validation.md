@@ -1,3 +1,5 @@
+[example in code]()
+
 ### With useState()
 
 Supposed we have a form control that is an input field that accepts text. Our user interacts with the input field to enter their email address. A simple validation that we can perform is to check if the entered email address includes an `@`. Managing this state via useState can look like the following:
@@ -12,13 +14,13 @@ Supposed we have a form control that is an input field that accepts text. Our us
        setEnteredEmail(event.target.value);
     };
 
-    // handler that triggers when for onBlur event
+    // handler that triggers for onBlur event (User deselects text input)
     const validateEmailHandler = () => {
        setEmailIsValid(setEmailIsValid.includes("@"));
     };
 ```
 
-**Problem** ```js setEmailIsValid()``` relies on the most current state of ```js setEmailIsValid```. In some rare cases it is possible that stale state is passed to our state updating method, ```js setEmailIsValid()```. This problem is further exacerbated if one piece of state relies on 2 or more other different component states.
+**Problem** ```js setEmailIsValid()``` relies on the most current state of ```js enteredEmail```. In some rare cases it is possible that stale state is passed to our state updating method, ```js setEmailIsValid()```. This problem is further exacerbated if one piece of state relies on 2 or more other different component states.
 
 ### Solution: useReducer()
 
