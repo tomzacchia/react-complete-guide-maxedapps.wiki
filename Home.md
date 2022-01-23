@@ -63,3 +63,23 @@
 ```
 
 [Refs Description](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/f1422411f0c1532ad13cb175625bca0c150e2a01/src/components/Users/AddUser.js#L11)
+
+### useEffect
+
+Data fetching, setting up a subscription and manually changing the DOM in React components are side effects. There are two kinds of side effects in React components: those that require cleanup, and those that do not. Our callback functions are executed after **initial mounting** and if values referenced in dependencies array change between component re-renders.
+
+> `useEffect` behaves like `componentDidMount`, `componentDidUpdate` and `componentWillUnmount` combined
+
+** Effects without Cleanup **
+Network request and logging are common side effects that don't require cleanup. We run them and forget about them. 
+
+```js
+  useEffect(() => {
+    document.title = `You clicked ${count} times`;
+  });
+``` 
+
+`What does useEffect do?` We tell React that our component needs to do something after render. The function we pass in, anonymous in this case, will be referred to as our `effect`. By placing `useEffect` inside of our component we have access to the component's local memory via Javascript's closures.
+ 
+
+
