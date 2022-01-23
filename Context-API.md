@@ -28,7 +28,7 @@ The `Context` object comes with a `Provider` component that allows consuming com
 <MyContext.Provider value={{something: 'something'}}>
 ```
 
-Consumers will re-render every time the `Provider` re-renders because ```js{something: 'something'} === {something: 'something'}``` equates to ```jsfalse```. [Medium article](https://medium.com/@jvcjunior/reference-identity-in-javascript-react-performance-12a8354addad).
+Consumers will re-render every time the `Provider` re-renders because `{something: 'something'} === {something: 'something'}` equates to `false`. [Medium article](https://medium.com/@jvcjunior/reference-identity-in-javascript-react-performance-12a8354addad).
 
 ### 3. `useContext` hook
 
