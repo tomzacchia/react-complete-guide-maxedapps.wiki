@@ -10,19 +10,25 @@ Returns an instance of a Context object. When our subscribes to this Context obj
 
 **Note** defaultValue is optional due to the fact that it is only used if a component has no matching `Provider` in tree. This can be useful for testing `Components` in isolation without any wrapping. However even if we have to write a bit more code we would have more confidence by explicitly defining the `Provider` of the context. Additionally passing `defaultValue` into `React.createContext` is useful for destructuring. [see Stackoverflow article](https://stackoverflow.com/questions/49949099/react-createcontext-point-of-defaultvalue)
 
-```js const { count } = React.useContext(CountStateContext)```
+```js 
+const { count } = React.useContext(CountStateContext)
+```
 
 ### 2. Context.Provider
 
-```js <MyContext.Provider value={/* some value */}>```
+```js 
+<MyContext.Provider value={/* some value */}>
+```
 
 The `Context` object comes with a `Provider` component that allows consuming components to subscribe to context changes. We use the `value` prop, which will be passed to consuming components.
 
 **NOTE** Whenever `Provider`'s value prop changes all consumers will re-render. React compares references of objects to determine when to re-render as such it is possible to trigger unnecessary renders in consumers.
 
-```js <MyContext.Provider value={{something: 'something'}}>```
+```js 
+<MyContext.Provider value={{something: 'something'}}>
+```
 
-Consumers will re-render every time the `Provider` re-renders because ```{something: 'something'} === {something: 'something'}``` equates to ```js false```. [Medium article](https://medium.com/@jvcjunior/reference-identity-in-javascript-react-performance-12a8354addad).
+Consumers will re-render every time the `Provider` re-renders because ```js{something: 'something'} === {something: 'something'}``` equates to ```jsfalse```. [Medium article](https://medium.com/@jvcjunior/reference-identity-in-javascript-react-performance-12a8354addad).
 
 ### 3. `useContext` hook
 
