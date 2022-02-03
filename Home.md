@@ -32,6 +32,13 @@
 * [useReducer in code](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/a49155d496be93b0e5516b5cb9b9c37391cdfbfe/src/components/Login/Login.js)
 * [useReducer - Form Input Example](https://github.com/tomzacchia/react-complete-guide-maxedapps/wiki/useReducer-Example---Form-Input-and-Validation)
 
+## React Optimizations
+* [React Diffs Example](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/772e568785fc99010e0e55c03f67c2befb19b49a/src/App.js#L7)
+* [React Diffs with Child Components](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/0ba556b9daa3e1a0ed9ae8394fe3568ef73ae8ef/src/App.js#L20)
+* [React.memo()](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/8aa39013526ad4d4c5e922c4294566850590ae5f/src/components/Demo/demo.js#L8)
+* [useCallback to prevent re-assigning functions on re-evaluation](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/dd7ddb2a83d1f788cf55a5d6ff1be9b2b32590ba/src/App.js#L9)
+* [useCallback and function closures](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/2121e7f7c8000d5526cf69063f864073637932cd/src/App.js#L10)
+
 
 ***
 
@@ -74,7 +81,6 @@
 ```
 
 [Refs Description](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/f1422411f0c1532ad13cb175625bca0c150e2a01/src/components/Users/AddUser.js#L11)
-
 
 ***
 
