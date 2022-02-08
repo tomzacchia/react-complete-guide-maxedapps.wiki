@@ -39,6 +39,9 @@
 * [useCallback to prevent re-assigning functions on re-evaluation](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/dd7ddb2a83d1f788cf55a5d6ff1be9b2b32590ba/src/App.js#L9)
 * [useCallback and function closures](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/2121e7f7c8000d5526cf69063f864073637932cd/src/App.js#L10)
 
+# React and Making HTTP Requests
+* [Important note on useEffect and functions that change state](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/d7212c2fe188807f94cc9a30411608b4deb5c48f/src/App.js#L44)
+
 
 ***
 
