@@ -42,6 +42,9 @@
 ## React and Making HTTP Requests
 * [Important note on useEffect and functions that change state](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/d7212c2fe188807f94cc9a30411608b4deb5c48f/src/App.js#L44)
 
+## Custom Hooks
+* [Considerations For useCallback to Prevent Infinite Loops](https://github.com/tomzacchia/react-complete-guide-maxedapps/blob/689bb7767e1afc59d2d87dd5b6cd874bede1feb1/src/App.js#L12)
+
 
 ***
 
